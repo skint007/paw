@@ -68,6 +68,13 @@
       "repo": "https://github.com/skint007/gh-asset-pkg.git",
       "branch": "main",
       "subdir": "aur"
+    },
+    {
+      "name": "cleandesk",
+      "desc": "Remote desktop for the computers on your own Tailscale network",
+      "repo": "https://github.com/skint007/cleandesk.git",
+      "branch": "main",
+      "subdir": "aur"
     }
   ]
 }
